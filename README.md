@@ -4,7 +4,7 @@ A comprehensive frontend prototype showcasing 8 core AI platform features, built
 
 ## 🚀 Live Demo
 
-[View Live Prototype](https://your-deployment-url.vercel.app)
+[View Live Prototype](https://assessment-alpha-sandy.vercel.app/)
 
 ## 📋 Assessment Overview
 
@@ -138,9 +138,7 @@ Deployed on Vercel with:
 
 ## 🔧 Installation & Setup
 
-\`\`\`bash
-# Clone the repository
-git clone https://github.com/your-username/ai-interface-prototype
+
 
 # Install dependencies
 npm install
