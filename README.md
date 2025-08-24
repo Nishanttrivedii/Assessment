@@ -47,7 +47,7 @@ Based on research, I identified these essential features that provide the most v
 - **Components**: Consistent shadcn/ui component library
 
 ### Figma Design
-[View Design Mockup](https://figma.com/your-design-link)
+/screenshots
 
 ### Tailwind Mapping
 - Semantic design tokens in `globals.css`
