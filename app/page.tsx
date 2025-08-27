@@ -109,7 +109,7 @@ export default function AIInterface() {
 
       {/* Main content */}
       <div className="flex-1 flex flex-col md:ml-0">
-        <main className="flex-1 overflow-hidden">{renderActiveView()}</main>
+        <main className="flex-1 overflow-auto">{renderActiveView()}</main>
       </div>
 
       {/* Mobile overlay */}
